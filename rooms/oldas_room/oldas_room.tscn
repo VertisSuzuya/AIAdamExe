@@ -135,7 +135,7 @@ metadata/_custom_type_script = "uid://chu4bvqgwxuts"
 
 [node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="nightstand" unique_id=1930852281]
 position = Vector2(-42, 125)
-polygon = PackedVector2Array(-98, -114, -76, -69, 157, -6, 237, -35, 238, -187, 182, -216, 180, -174, 76, -190, 80, -234, 51, -239, 44, -208, -54, -215, -56, -246, -84, -245)
+polygon = PackedVector2Array(-98, -114, -76, -69, 157, -6, 237, -35, 238, -187, 182, -216, 80, -234, 51, -239, -56, -246, -84, -245)
 
 [node name="bed" type="Area2D" parent="." unique_id=1723255190]
 process_mode = 1
@@ -228,7 +228,7 @@ script = ExtResource("9_ultcx")
 metadata/_custom_type_script = "uid://chu4bvqgwxuts"
 
 [node name="knife" parent="." unique_id=560477882 instance=ExtResource("19_xwqog")]
-position = Vector2(1680, 868)
+position = Vector2(2002, 847)
 
 [node name="tv" type="Area2D" parent="." unique_id=332128744]
 process_mode = 1

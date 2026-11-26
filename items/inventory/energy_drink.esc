@@ -6,7 +6,7 @@
 	else:
 		say($olda, "Pár energetiků. Udrží mě vzhůru. Aspoň chvíli.")
 
-:use
+:use olda
 	if not fatigue_on:
 		say($olda, "Ještě nejsem unavenej. Schovám si ho.")
 	else:

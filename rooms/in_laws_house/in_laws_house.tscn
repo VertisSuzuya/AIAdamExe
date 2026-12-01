@@ -14,6 +14,7 @@
 [ext_resource type="PackedScene" uid="uid://b17k0ge47qx0b" path="res://characters/police_officer/police_officer.tscn" id="12_o766k"]
 [ext_resource type="Texture2D" uid="uid://c4t8iltwqe0bp" path="res://characters/police_officer/police_officer.png" id="13_jdyqk"]
 [ext_resource type="Texture2D" uid="uid://5je7xkejvpqu" path="res://rooms/in_laws_house/neighbor_tape.png" id="13_pjk35"]
+[ext_resource type="Texture2D" uid="uid://nk0dtbjop5pk" path="res://grafika/light_round.tres" id="16_085fk"]
 [ext_resource type="Texture2D" uid="uid://dmosdxj63fgv6" path="res://grafika/trash_bin_street.png" id="20_trashbin"]
 
 [sub_resource type="Gradient" id="Gradient_6wxwk"]
@@ -74,8 +75,10 @@ global_id = "player_start"
 is_start_location = true
 metadata/_custom_type_script = "uid://chu4bvqgwxuts"
 
-[node name="CanvasModulate" type="CanvasModulate" parent="." unique_id=1813585703]
+[node name="CanvasModulate" type="CanvasModulate" parent="." unique_id=1813585703 node_paths=PackedStringArray("lights")]
 script = ExtResource("7_0j0y6")
+lights = NodePath("../Node2D")
+lights_fade = 10.0
 
 [node name="Aidam" parent="." unique_id=1389523226 instance=ExtResource("8_apv0d")]
 
@@ -197,3 +200,16 @@ shape = SubResource("RectangleShape2D_trash_bin_end")
 position = Vector2(60, 65)
 script = ExtResource("6_kp83i")
 metadata/_custom_type_script = "uid://chu4bvqgwxuts"
+
+[node name="Node2D" type="Node2D" parent="." unique_id=514725752]
+
+[node name="PointLight2D" type="PointLight2D" parent="Node2D" unique_id=882289689]
+position = Vector2(1733.0001, 485)
+scale = Vector2(2.328125, 2.2792969)
+color = Color(0.6406308, 0.40947884, 1.347661e-06, 1)
+texture = ExtResource("16_085fk")
+
+[node name="PointLight2D2" type="PointLight2D" parent="Node2D" unique_id=777950673]
+position = Vector2(145, 640)
+scale = Vector2(1.4296875, 1.4003906)
+texture = ExtResource("16_085fk")

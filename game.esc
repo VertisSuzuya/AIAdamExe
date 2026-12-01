@@ -103,6 +103,8 @@
 	set_global("neighbor_asked_night", false)
 	set_global("neighbor_asked_father", false)
 	set_global("diary_in_laws", false)
+	set_global("neighbor_gone", false)
+	
 	
 	set_global("camera_bought", false)
 	set_global("camera_placed", false)
@@ -245,7 +247,18 @@
 			say($aidam, "Je jedenáct. Ve dvanáct u lavičky v dlouhé aleji.", "", "avatar")
 		elif day_minute >= 690 and day_minute < 720:
 			say($aidam, "Půl dvanáctý! Za půl hodiny sraz v parku.", "", "avatar")
-	
+	# Pátek 20:00: soused jde domů, pak už s ním nejde mluvit.
+	if game_day == 4 and day_minute >= 1200 and not neighbor_gone:
+		if ESC_CURRENT_SCENE == "in_laws_house":
+			queue_event("in_laws_house", "neighbor_leave")
+		else:
+			set_global("neighbor_gone", true)
+	# Pátek 19:00: připomínka, dokud Olda se sousedem nemluvil.
+	if game_day == 4 and day_minute >= 1140 and day_minute < 1170 and stop_in_laws and not neighbor_talked and ESC_CURRENT_SCENE != "in_laws_house":
+		if in_laws_visited:
+			say($aidam, "Ten dědek na Konečné tam nebude sedět věčně. Jestli se ho chceš na něco zeptat, pohni.", "", "avatar")
+		else:
+			say($aidam, "Ještě bychom stihli Konečnou. Ať víš, co se u nich děje.", "", "avatar")
 	# Sobota po zprávách: výpadky, AIdam přebírá tělo i ve dne.
 	# Mezi výpadky aspoň 2 hodiny (blackout_last), ať se nenahromadí.
 	if game_day == 5 and news_seen:

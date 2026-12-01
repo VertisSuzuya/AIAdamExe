@@ -79,6 +79,7 @@ metadata/_custom_type_script = "uid://chu4bvqgwxuts"
 
 [node name="CanvasModulate" type="CanvasModulate" parent="." unique_id=1813585703]
 script = ExtResource("9_lw5ix")
+lights_fade = 10.0
 
 [node name="exit_infront_school" type="Area2D" parent="." unique_id=1166144501]
 position = Vector2(821, 656)

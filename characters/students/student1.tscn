@@ -6,8 +6,8 @@
 [ext_resource type="Script" uid="uid://chu4bvqgwxuts" path="res://addons/escoria-core/game/core-scripts/esc_interaction_location.gd" id="5_f8lgp"]
 
 [sub_resource type="CapsuleShape2D" id="CapsuleShape2D_vqt0v"]
-radius = 26.0
-height = 178.0
+radius = 20.0
+height = 122.0
 
 [node name="student1" type="Area2D" unique_id=294159516]
 process_mode = 1
@@ -26,16 +26,16 @@ position = Vector2(1, 0)
 shape = SubResource("CapsuleShape2D_vqt0v")
 
 [node name="ESCDialogLocation" type="Marker2D" parent="." unique_id=421600479]
-position = Vector2(1, -176)
+position = Vector2(23, -76)
 script = ExtResource("3_qixqd")
 metadata/_custom_type_script = "uid://85bledusisk1"
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=1908910693]
-position = Vector2(-0.499998, 2.2500017)
-scale = Vector2(0.2631579, 0.35894492)
+position = Vector2(1, -0.99999857)
+scale = Vector2(0.24269006, 0.26548162)
 texture = ExtResource("2_3ykut")
 
 [node name="ESCInteractionLocation" type="Marker2D" parent="." unique_id=1667240957]
-position = Vector2(51, 106)
+position = Vector2(-41, 76)
 script = ExtResource("5_f8lgp")
 metadata/_custom_type_script = "uid://chu4bvqgwxuts"

@@ -166,6 +166,7 @@ shape = SubResource("RectangleShape2D_vqt0v")
 [node name="CanvasModulate" type="CanvasModulate" parent="." unique_id=1003792598 node_paths=PackedStringArray("lights")]
 script = ExtResource("12_e1v8y")
 lights = NodePath("../Node2D")
+lights_fade = 10.0
 
 [node name="cafe_front" type="Area2D" parent="." unique_id=808145947]
 process_mode = 1

@@ -31,7 +31,7 @@
 			say($jana, "Nesvaluj to na mě. ...Ale jestli to vydržíš, tak možná.")
 			done
 	say($jana, "Teď bydlíme u našich, na konečné. Táta na tebe pořád nadává, tak tam radši zatím nejezdi.")
-	say($aidam, "Na konečné. U rodičů. Dobře vědět.", "", "avatar")
+	say($aidam, "Na konečné. U rodičů. Dobré vědět.", "", "avatar")
 	say($klarka, "Tati, půjdeme zítra do parku? Na procházku? Prosím!")
 	say($jana, "Zítra ve dvanáct. Ve Stromovce, u první lavičky v dlouhé aleji.")
 	say($jana, "A buď tam včas. Klárka se bude těšit.")

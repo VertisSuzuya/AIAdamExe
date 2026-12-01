@@ -28,8 +28,8 @@
 		accept_input("ALL")
 
 :apply_time
-	# Soused sedí na verandě jen v pátek.
-	if game_day == 4:
+	# Soused sedí na verandě jen v pátek do 20:00.
+	if game_day == 4 and day_minute < 1200 and not neighbor_gone:
 		set_active("neighbor", true)
 	else:
 		set_active("neighbor", false)
@@ -55,4 +55,17 @@
 	say($olda, "Odjíždějí. Konečně.")
 	set_active("police_car", false)
 	set_active("police_officer", false)
+	accept_input("ALL")
+
+:neighbor_leave
+	# Spouští :half_hour v game.esc v pátek ve 20:00, když je tu Olda.
+	accept_input("SKIP")
+	set_global("neighbor_gone", true)
+	if neighbor_talked:
+		say($neighbor, "Už je tma. Jdu dovnitř. A vy byste měl jít domů, Oldřichu.")
+	else:
+		say($neighbor, "Už je tma. Jdu dovnitř.")
+	set_active("neighbor", false)
+	if not neighbor_talked:
+		say($aidam, "A je pryč. Dneska už nám dědek nic neřekne.", "", "avatar")
 	accept_input("ALL")

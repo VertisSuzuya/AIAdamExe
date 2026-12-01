@@ -41,7 +41,7 @@ size = Vector2(298, 246)
 size = Vector2(806, 109)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_trash_bin_fit"]
-size = Vector2(80, 170)
+size = Vector2(56, 119)
 
 [node name="fit_front" type="Node2D" unique_id=1381403444]
 script = ExtResource("1_i1l5q")
@@ -78,6 +78,7 @@ metadata/_custom_type_script = "uid://chu4bvqgwxuts"
 [node name="CanvasModulate" type="CanvasModulate" parent="." unique_id=1813585703 node_paths=PackedStringArray("lights")]
 script = ExtResource("7_csjcf")
 lights = NodePath("../Node2D")
+lights_fade = 10.0
 
 [node name="exit_to_stromovka" type="Area2D" parent="." unique_id=1166144501]
 position = Vector2(1772, 773)
@@ -137,12 +138,12 @@ script = ExtResource("6_dkhud")
 metadata/_custom_type_script = "uid://chu4bvqgwxuts"
 
 [node name="student1" parent="." unique_id=294159516 instance=ExtResource("11_fnu72")]
-position = Vector2(641, 646)
+position = Vector2(651, 664)
 global_id = "student_1"
 dialog_color = Color(0.1937885, 0.47977793, 0.28580463, 1)
 
 [node name="student2" parent="." unique_id=418273567 instance=ExtResource("12_wjufx")]
-position = Vector2(569, 649)
+position = Vector2(598, 661)
 global_id = "student_2"
 dialog_color = Color(0.8634428, 0.48788664, 0.13335153, 1)
 
@@ -160,12 +161,12 @@ inventory_texture_hovered = ExtResource("20_trashbin")
 metadata/_custom_type_script = "uid://dshelmw7y44qg"
 
 [node name="Sprite2D" type="Sprite2D" parent="trash_bin_fit" unique_id=1563535988]
-position = Vector2(0, -86)
-scale = Vector2(0.55, 0.55)
+position = Vector2(-11.837504, -60.324997)
+scale = Vector2(0.37718973, 0.38646495)
 texture = ExtResource("20_trashbin")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="trash_bin_fit" unique_id=715582453]
-position = Vector2(0, -86)
+position = Vector2(-12, -60.5)
 shape = SubResource("RectangleShape2D_trash_bin_fit")
 
 [node name="ESCInteractionLocation" type="Marker2D" parent="trash_bin_fit" unique_id=1827966946]
@@ -176,7 +177,7 @@ metadata/_custom_type_script = "uid://chu4bvqgwxuts"
 [node name="Node2D" type="Node2D" parent="." unique_id=625634756]
 
 [node name="PointLight2D" type="PointLight2D" parent="Node2D" unique_id=601558488]
-position = Vector2(806, 460)
+position = Vector2(811, 435)
 texture = ExtResource("14_kpimt")
 
 [node name="PointLight2D2" type="PointLight2D" parent="Node2D" unique_id=2046641007]
@@ -184,6 +185,6 @@ position = Vector2(1495, 462)
 texture = ExtResource("14_kpimt")
 
 [node name="PointLight2D3" type="PointLight2D" parent="Node2D" unique_id=1394492398]
-position = Vector2(377, 474)
+position = Vector2(377, 475)
 color = Color(1, 0.8472311, 0.47657922, 1)
 texture = ExtResource("14_kpimt")

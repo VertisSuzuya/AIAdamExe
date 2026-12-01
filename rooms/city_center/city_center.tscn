@@ -8,6 +8,7 @@
 [ext_resource type="Script" uid="uid://chu4bvqgwxuts" path="res://addons/escoria-core/game/core-scripts/esc_interaction_location.gd" id="8_rj8un"]
 [ext_resource type="Script" uid="uid://bg1sl307y6lbi" path="res://systems/room_lighting.gd" id="9_i337v"]
 [ext_resource type="PackedScene" uid="uid://cw7m0eg4xfg6r" path="res://characters/salon_robot/salon_robot.tscn" id="10_6o0rg"]
+[ext_resource type="Texture2D" uid="uid://nk0dtbjop5pk" path="res://grafika/light_round.tres" id="13_chstx"]
 [ext_resource type="Script" uid="uid://dshelmw7y44qg" path="res://addons/escoria-core/game/core-scripts/esc_item.gd" id="13_x0xlu"]
 [ext_resource type="PackedScene" uid="uid://cttkkqymf5mgr" path="res://characters/aidam/aidam.tscn" id="14_ipes3"]
 [ext_resource type="Texture2D" uid="uid://dmosdxj63fgv6" path="res://grafika/trash_bin_street.png" id="20_trashbin"]
@@ -77,8 +78,10 @@ global_id = "player_start"
 is_start_location = true
 metadata/_custom_type_script = "uid://chu4bvqgwxuts"
 
-[node name="CanvasModulate" type="CanvasModulate" parent="." unique_id=1813585703]
+[node name="CanvasModulate" type="CanvasModulate" parent="." unique_id=1813585703 node_paths=PackedStringArray("lights")]
 script = ExtResource("9_i337v")
+lights = NodePath("../Node2D")
+lights_fade = 10.0
 
 [node name="Aidam" parent="." unique_id=1389523226 instance=ExtResource("14_ipes3")]
 
@@ -196,3 +199,23 @@ shape = SubResource("RectangleShape2D_terminal")
 position = Vector2(0, 60)
 script = ExtResource("8_rj8un")
 metadata/_custom_type_script = "uid://chu4bvqgwxuts"
+
+[node name="Node2D" type="Node2D" parent="." unique_id=1453626170]
+
+[node name="PointLight2D" type="PointLight2D" parent="Node2D" unique_id=913102661]
+position = Vector2(868.00006, 450)
+scale = Vector2(1.9931641, 2.1054688)
+color = Color(0.6731477, 0.41540962, 7.70092e-07, 1)
+texture = ExtResource("13_chstx")
+
+[node name="PointLight2D2" type="PointLight2D" parent="Node2D" unique_id=988702560]
+position = Vector2(1494, 437)
+scale = Vector2(2.0821846, 2.27565)
+color = Color(0.6731477, 0.41540962, 7.70092e-07, 1)
+texture = ExtResource("13_chstx")
+
+[node name="PointLight2D3" type="PointLight2D" parent="Node2D" unique_id=588493217]
+position = Vector2(2142, 433)
+scale = Vector2(1.9874429, 2.1426551)
+color = Color(0.6731477, 0.41540962, 7.70092e-07, 1)
+texture = ExtResource("13_chstx")

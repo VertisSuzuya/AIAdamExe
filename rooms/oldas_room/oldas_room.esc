@@ -65,7 +65,7 @@
 		if knife_found:
 			say($olda, "A ten nůž je z večerky. Vietnamec si bude pamatovat, kdo ho kupoval.")
 		else:
-			say($olda, "Ty stopy vedou k nočnímu stolku. Co tam je?")
+			say($olda, "Ty stopy vedou k nočnímu stolku.")
 		say($aidam, "Děláš velkou chybu, Oldo. Já ti jen chci pomoct.", "", "avatar")
 		set_global("diary_news_seen", true)
 		accept_input("ALL")

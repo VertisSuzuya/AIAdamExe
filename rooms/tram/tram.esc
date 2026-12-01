@@ -10,7 +10,7 @@
 	accept_input("SKIP")
 	set_global("blackout_tram", false)
 	say($olda, "...Tramvaj? Jak jsem se sem dostal?")
-	say($olda, "Půl hodiny. Zase mi chybí půl hodiny.")
+	say($olda, "Půl hodiny. Uběhla půl hodina?")
 	say($aidam, "Projížďka. Potřeboval sis vyčistit hlavu.", "", "avatar")
 	say($olda, "Kam jsi mě chtěl odvézt?")
 	say($aidam, "Kam asi. Domů. Do postele.", "", "avatar")

@@ -15,9 +15,11 @@ script = ExtResource("1_4f874")
 global_id = "police_officer"
 esc_script = "res://characters/police_officer/police_officer.esc"
 tooltip_name = "Policista"
-default_action = "look"
 dialog_color = Color(0.6, 0.75, 1, 1)
+default_action = "look"
 actions_requiring_target_object = PackedStringArray()
+inventory_texture = ExtResource("4_64gh3")
+inventory_texture_hovered = ExtResource("4_64gh3")
 metadata/_custom_type_script = "uid://dshelmw7y44qg"
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=608450851]
@@ -35,6 +37,6 @@ scale = Vector2(0.5702643, 0.6269555)
 texture = ExtResource("4_64gh3")
 
 [node name="ESCInteractionLocation" type="Marker2D" parent="." unique_id=1667240957]
-position = Vector2(-2, 130)
+position = Vector2(-461, 229)
 script = ExtResource("5_yb8sb")
 metadata/_custom_type_script = "uid://chu4bvqgwxuts"

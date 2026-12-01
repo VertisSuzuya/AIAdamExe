@@ -91,6 +91,10 @@ internal/esc_change_verb_created_by_simplemouse_plugin=true
 ui/custom_image=""
 dialog_simple/left_click_action="Instant finish"
 
+[gui]
+
+theme/custom_font="uid://8y5p4aj0ajr6"
+
 [input]
 
 esc_show_debug_prompt={

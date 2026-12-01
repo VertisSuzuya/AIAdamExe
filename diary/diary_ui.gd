@@ -1,8 +1,6 @@
 extends Control
-# Kořen scény diary_ui. Panel (uzel "panel") vyjíždí zleva, když myš najede
-# na úzký pruh u levého okraje obrazovky.
-# Myš se zjišťuje proti pevným oblastem (ne přes signály panelu), takže se při
-# pohybu panelu otevírání a zavírání nepřepíná dokola.
+# Kořen scény diary_ui. Panel (uzel "panel") vyjíždí zleva a zajíždí zpět
+# po kliknutí na vyčnívající záložku „AIdam“ (oblast tab_rect, jezdí s panelem).
 #
 # Obsah bere z autoloadu diary: záložky dnů (jen dny do aktuálního),
 # záznamy vybraného dne a u aktuálního dne tlačítko „Začít den znovu“
@@ -14,8 +12,8 @@ const DAY_SHORT = ["Po", "Út", "St", "Čt", "Pá", "So", "Ne"]
 
 @export var peek_width: float = 48.0      # kolik panelu zůstane vidět, když je zavřený
 @export var slide_time: float = 0.35
-@export var close_delay: float = 0.15     # jak dlouho musí být myš mimo, než se zavře
-@export var hover_margin: float = 12.0    # tolerance okolo otevřeného panelu
+## Záložka „AIdam“ v souřadnicích panelu, klik na ni deník otevře a zavře.
+@export var tab_rect: Rect2 = Rect2(512, 70, 64, 175)
 
 ## Oblast záložek dnů a tlačítka v souřadnicích panelu (x, y, šířka, výška).
 @export var tabs_rect: Rect2 = Rect2(60, 110, 405, 56)
@@ -31,7 +29,6 @@ const DAY_SHORT = ["Po", "Út", "St", "Čt", "Pá", "So", "Ne"]
 var _tween: Tween
 var _is_open: bool = false
 var _open_x: float = 0.0
-var _outside_time: float = 0.0
 var _initialized: bool = false
 
 var _tab_buttons: Array = []
@@ -81,36 +78,24 @@ func _closed_x() -> float:
 
 
 func _process(delta: float) -> void:
-	if not _initialized or not visible:
+	if not _confirming:
 		return
+	_confirm_left -= delta
+	if _confirm_left <= 0.0:
+		_cancel_confirm()
 
-	if _confirming:
-		_confirm_left -= delta
-		if _confirm_left <= 0.0:
-			_cancel_confirm()
 
-	var mouse: Vector2 = get_local_mouse_position()
-	var top: float = panel.position.y
-	var height: float = panel.size.y
-	# Pruh u levého okraje, který otevírá deník (pevná pozice, nehýbe se s panelem).
-	var strip := Rect2(-100.0, top, 100.0 + peek_width, height)
-
-	if _is_open:
-		var open_rect := Rect2(_open_x, top, panel.size.x, height).grow(hover_margin)
-		if open_rect.has_point(mouse) or strip.has_point(mouse):
-			_outside_time = 0.0
-		else:
-			_outside_time += delta
-			if _outside_time >= close_delay:
-				_set_open(false)
-	else:
-		if strip.has_point(mouse):
-			_set_open(true)
+func _on_tab_gui_input(event: InputEvent) -> void:
+	if event is InputEventMouseButton and event.pressed \
+			and event.button_index == MOUSE_BUTTON_LEFT:
+		# Klik na záložku nesmí projít do hry (Olda by šel).
+		get_viewport().set_input_as_handled()
+		if _initialized:
+			_set_open(not _is_open)
 
 
 func _set_open(value: bool) -> void:
 	_is_open = value
-	_outside_time = 0.0
 	panel.mouse_filter = Control.MOUSE_FILTER_STOP if value else Control.MOUSE_FILTER_IGNORE
 	_set_buttons_mouse(value)
 	if value:
@@ -153,6 +138,15 @@ func _build_controls() -> void:
 	panel.add_child(_restart_button)
 	_cancel_confirm()
 	_set_buttons_mouse(false)
+
+	# Záložka jezdí s panelem a chytá klik i u zavřeného deníku.
+	var tab := Control.new()
+	tab.name = "open_tab"
+	tab.position = tab_rect.position
+	tab.size = tab_rect.size
+	tab.mouse_filter = Control.MOUSE_FILTER_STOP
+	tab.gui_input.connect(_on_tab_gui_input)
+	panel.add_child(tab)
 
 
 # Zavřený deník nesmí chytat kliknutí do hry ani přes tlačítka.

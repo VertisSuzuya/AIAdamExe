@@ -70,24 +70,8 @@ script = ExtResource("3")
 
 [node name="detector_in" type="Control" parent="panel" unique_id=1303222566]
 anchors_preset = 0
-offset_top = 3.0
-offset_right = 1918.0
-offset_bottom = 64.0
-mouse_filter = 1
+offset_left = 835.0
+offset_right = 1085.0
+offset_bottom = 65.0
 
-[node name="detector_out" type="Control" parent="panel" unique_id=1010056943]
-layout_mode = 1
-anchor_top = -4.469
-anchor_right = 1.0
-anchor_bottom = 0.18
-offset_left = 2.0
-offset_top = 4.1119385
-offset_right = 2.0
-offset_bottom = -18.64
-grow_horizontal = 2
-grow_vertical = 2
-mouse_filter = 1
-
-[connection signal="mouse_entered" from="panel/detector_in" to="." method="detector_in"]
-[connection signal="gui_input" from="panel/detector_out" to="." method="_on_detector_out_gui_input"]
-[connection signal="mouse_entered" from="panel/detector_out" to="." method="detector_out"]
+[connection signal="gui_input" from="panel/detector_in" to="." method="_on_detector_in_gui_input"]

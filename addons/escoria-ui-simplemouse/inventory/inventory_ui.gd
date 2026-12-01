@@ -70,19 +70,19 @@ func hide_inventory():
 	being_closed = false
 
 
-func detector_in():
-	if not inventory_visible:
-		inventory_scene.get_node("MarginContainer/ScrollContainer/container").item_focused = false
-		show_inventory()
-	$panel/detector_out.show()
-
-
-func detector_out():
+# Klik na záložku „INVENTÁŘ“ inventář otevře, další klik na ni ho zavře.
+func toggle_inventory() -> void:
+	if being_opened or being_closed:
+		return
 	if inventory_visible:
 		hide_inventory()
-	$panel/detector_out.hide()
+	else:
+		inventory_scene.get_node("MarginContainer/ScrollContainer/container").item_focused = false
+		show_inventory()
 
 
-
-func _on_detector_out_gui_input(event):
-	detector_out()
+func _on_detector_in_gui_input(event: InputEvent) -> void:
+	if event is InputEventMouseButton and event.pressed and event.button_index == MOUSE_BUTTON_LEFT:
+		# Klik na záložku nesmí projít do hry (Olda by šel).
+		accept_event()
+		toggle_inventory()

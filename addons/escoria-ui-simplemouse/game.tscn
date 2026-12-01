@@ -7,7 +7,6 @@
 [ext_resource type="PackedScene" uid="uid://b3hru28v8y36i" path="res://addons/escoria-ui-simplemouse/tooltip/target_tooltip.tscn" id="6"]
 [ext_resource type="PackedScene" uid="uid://u8an5av5fuxx" path="res://addons/escoria-core/ui_library/menus/main_menu/main_menu.tscn" id="7"]
 [ext_resource type="PackedScene" uid="uid://gfjgmbcafyyt" path="res://addons/escoria-core/ui_library/menus/pause_menu/pause_menu.tscn" id="8"]
-[ext_resource type="FontFile" path="res://addons/escoria-ui-simplemouse/fonts/caslonantique.tres" id="8_c4xbd"]
 [ext_resource type="Theme" uid="uid://cujvdn6gu1j74" path="res://addons/escoria-ui-simplemouse/theme.tres" id="9"]
 [ext_resource type="Texture2D" uid="uid://ecjtsbqxh8h0" path="res://grafika/timebackground.png" id="10_k6xou"]
 [ext_resource type="Script" uid="uid://dkgb7s4xbjygj" path="res://addons/escoria-ui-simplemouse/casui.gd" id="11_2mv1l"]
@@ -35,7 +34,6 @@ layer = 2
 [node name="tooltip" parent="ui" unique_id=745625052 instance=ExtResource("6")]
 offset_right = 1.0
 mouse_filter = 2
-theme_override_fonts/normal_font = ExtResource("8_c4xbd")
 theme_override_font_sizes/normal_font_size = 21
 text = "[center][color=#000000][/color][/center]"
 fit_content = true

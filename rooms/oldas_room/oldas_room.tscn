@@ -86,6 +86,7 @@ position = Vector2(483, 596)
 script = ExtResource("8_0xtuq")
 global_id = "window"
 esc_script = "res://rooms/oldas_room/window.esc"
+tooltip_name = "okno s výhledem na ulici"
 actions_requiring_target_object = PackedStringArray()
 metadata/_custom_type_script = "uid://dshelmw7y44qg"
 
@@ -101,6 +102,7 @@ metadata/_custom_type_script = "uid://chu4bvqgwxuts"
 
 [node name="Alarm" parent="." unique_id=764769222 instance=ExtResource("9_1jew0")]
 position = Vector2(1600, 737)
+tooltip_name = "budík"
 
 [node name="ESCInteractionLocation" type="Marker2D" parent="Alarm" unique_id=831776487]
 position = Vector2(-75, 248)
@@ -109,9 +111,11 @@ metadata/_custom_type_script = "uid://chu4bvqgwxuts"
 
 [node name="Batteries" parent="." unique_id=768690128 instance=ExtResource("10_x0yt2")]
 position = Vector2(361, 963)
+tooltip_name = "baterie"
 
 [node name="OldasFamilyPicture" parent="." unique_id=1707046650 instance=ExtResource("11_x0yt2")]
 position = Vector2(1726, 757)
+tooltip_name = "obrázek s rodinou"
 
 [node name="ESCInteractionLocation" type="Marker2D" parent="OldasFamilyPicture" unique_id=1694696847]
 position = Vector2(-38, 241)
@@ -124,6 +128,7 @@ position = Vector2(1643, 861)
 script = ExtResource("8_0xtuq")
 global_id = "nightstand"
 esc_script = "res://rooms/oldas_room/nightstand.esc"
+tooltip_name = "noční stolek"
 actions_requiring_target_object = PackedStringArray()
 metadata/_custom_type_script = "uid://dshelmw7y44qg"
 
@@ -143,6 +148,7 @@ position = Vector2(757, 927)
 script = ExtResource("8_0xtuq")
 global_id = "bed"
 esc_script = "res://rooms/oldas_room/bed.esc"
+tooltip_name = "postel"
 actions_requiring_target_object = PackedStringArray()
 metadata/_custom_type_script = "uid://dshelmw7y44qg"
 
@@ -236,6 +242,7 @@ position = Vector2(109, 472)
 script = ExtResource("8_0xtuq")
 global_id = "tv"
 esc_script = "res://rooms/oldas_room/tv.esc"
+tooltip_name = "televize"
 actions_requiring_target_object = PackedStringArray()
 metadata/_custom_type_script = "uid://dshelmw7y44qg"
 

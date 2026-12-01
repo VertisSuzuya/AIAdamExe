@@ -11,6 +11,7 @@ process_mode = 1
 script = ExtResource("1_dkpww")
 global_id = "oldas_family_picture"
 esc_script = "res://items/inventory/oldas_family_picture.esc"
+tooltip_name = "obraz s rodinou"
 actions_requiring_target_object = PackedStringArray()
 inventory_texture = ExtResource("2_lrik2")
 inventory_texture_hovered = ExtResource("2_lrik2")

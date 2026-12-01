@@ -11,6 +11,7 @@ process_mode = 1
 script = ExtResource("1_k4o2e")
 global_id = "batteries"
 esc_script = "res://items/inventory/batteries.esc"
+tooltip_name = "baterky"
 actions_requiring_target_object = PackedStringArray("use")
 inventory_texture = ExtResource("2_t0p6q")
 inventory_texture_hovered = ExtResource("2_t0p6q")

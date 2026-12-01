@@ -197,6 +197,7 @@ position = Vector2(234, 939)
 script = ExtResource("7_a54ss")
 global_id = "construction"
 esc_script = "res://rooms/stromovka_crossroads/construction.esc"
+tooltip_name = "stavba"
 actions_requiring_target_object = PackedStringArray()
 inventory_texture = ExtResource("14_qjtn2")
 inventory_texture_hovered = ExtResource("14_qjtn2")

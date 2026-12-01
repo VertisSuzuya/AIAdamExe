@@ -107,6 +107,7 @@ lights = NodePath("../Node2D")
 
 [node name="drunk" parent="." unique_id=294159516 instance=ExtResource("12_wpulp")]
 position = Vector2(442, 739)
+tooltip_name = "opilec"
 default_action = "look"
 
 [node name="ticket" parent="." unique_id=807818916 instance=ExtResource("15_uwva0")]
@@ -139,6 +140,7 @@ position = Vector2(1024, 682)
 script = ExtResource("10_p4vv1")
 global_id = "coffee_mashine"
 esc_script = "res://rooms/home_street/coffee_mashine.esc"
+tooltip_name = "automat na kávu"
 default_action = "look"
 actions_requiring_target_object = PackedStringArray()
 metadata/_custom_type_script = "uid://dshelmw7y44qg"
@@ -158,6 +160,7 @@ position = Vector2(1242, 605)
 script = ExtResource("10_p4vv1")
 global_id = "telephone"
 esc_script = "res://rooms/home_street/telephone.esc"
+tooltip_name = "telefoní budka"
 default_action = "look"
 actions_requiring_target_object = PackedStringArray()
 metadata/_custom_type_script = "uid://dshelmw7y44qg"
@@ -177,6 +180,7 @@ position = Vector2(1207, 794)
 script = ExtResource("10_p4vv1")
 global_id = "trashbin_street"
 esc_script = "res://rooms/home_street/trashbin_street.esc"
+tooltip_name = "koš"
 default_action = "look"
 actions_requiring_target_object = PackedStringArray()
 metadata/_custom_type_script = "uid://dshelmw7y44qg"

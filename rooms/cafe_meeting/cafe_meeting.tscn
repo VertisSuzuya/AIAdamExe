@@ -30,9 +30,11 @@ metadata/_custom_type_script = "uid://fnwnfflaoeqp"
 [node name="jana" parent="." unique_id=294159516 instance=ExtResource("6_thkyx")]
 position = Vector2(1382, 679)
 esc_script = "res://characters/jana/jana.esc"
+tooltip_name = "Jana"
 
 [node name="klarka" parent="." unique_id=1984885114 instance=ExtResource("7_8nhxx")]
 position = Vector2(902, 364)
+tooltip_name = "Klárka"
 
 [node name="olda" type="Area2D" parent="." unique_id=1886642208]
 process_mode = 1

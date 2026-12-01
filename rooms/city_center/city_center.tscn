@@ -123,13 +123,14 @@ metadata/_custom_type_script = "uid://chu4bvqgwxuts"
 
 [node name="salon_robot" parent="." unique_id=294159516 instance=ExtResource("10_6o0rg")]
 position = Vector2(2816, 733)
-tooltip_name = "Robot prodavač"
+tooltip_name = "robot prodavač"
 
 [node name="salon_door" type="Area2D" parent="." unique_id=992203980]
 process_mode = 1
 position = Vector2(2685, 732)
 script = ExtResource("13_x0xlu")
 global_id = "salon_door"
+tooltip_name = "dveře do salónu"
 actions_requiring_target_object = PackedStringArray()
 metadata/_custom_type_script = "uid://dshelmw7y44qg"
 
@@ -148,7 +149,7 @@ position = Vector2(1290, 812)
 script = ExtResource("13_x0xlu")
 global_id = "trash_bin_center"
 esc_script = "res://rooms/city_center/trash_bin_center.esc"
-tooltip_name = "Koš"
+tooltip_name = "koš"
 default_action = "pickup"
 actions_requiring_target_object = PackedStringArray()
 inventory_texture = ExtResource("20_trashbin")
@@ -175,7 +176,7 @@ position = Vector2(1640, 812)
 script = ExtResource("13_x0xlu")
 global_id = "ai_terminal"
 esc_script = "res://rooms/city_center/ai_terminal.esc"
-tooltip_name = "Terminál policie"
+tooltip_name = "terminál policie"
 default_action = "use"
 actions_requiring_target_object = PackedStringArray()
 inventory_texture = ExtResource("21_terminal")

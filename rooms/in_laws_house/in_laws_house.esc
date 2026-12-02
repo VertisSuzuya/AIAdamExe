@@ -1,6 +1,7 @@
 :setup
 	if ESC_LAST_SCENE == "tram":
 		teleport($olda, $tram_stop)
+		set_angle($olda, 90)
 	else:
 		teleport($olda, $player_start)
 

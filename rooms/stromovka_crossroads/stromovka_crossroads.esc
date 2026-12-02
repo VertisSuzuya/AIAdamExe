@@ -4,8 +4,10 @@
 		set_angle($olda, 60)
 	elif ESC_LAST_SCENE == "fit_front":
 		teleport($olda, $exit_to_fit_front)
+		set_angle($olda, 270)
 	elif ESC_LAST_SCENE == "cafe_meeting":
 		teleport($olda, $cafe_door)
+		set_angle($olda, 180)
 	else:
 		teleport($olda, $player_start)
 	if brick_taken:

@@ -4,6 +4,7 @@
 		teleport($olda, $nightstand)
 	elif ESC_LAST_SCENE == "home_street":
 		teleport($olda, $exit_to_street)
+		set_angle($olda, 90)
 	elif ESC_LAST_SCENE == "tv_news":
 		teleport($olda, $tv)
 	else:

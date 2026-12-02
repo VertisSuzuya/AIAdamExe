@@ -3,6 +3,7 @@
 		teleport($olda, $shopkeeper)
 	else:
 		teleport($olda, $exit_to_home_street)
+		set_angle($olda, 90)
 
 :ready
 	# Po přehrání záznamu: Vietnamec nahraje záznamy na flashku.

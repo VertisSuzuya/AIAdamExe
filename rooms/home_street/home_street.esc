@@ -2,10 +2,13 @@
 	# Příchod: Olda stojí u východu, ze kterého přišel.
 	if ESC_LAST_SCENE == "oldas_room":
 		teleport($olda, $exit_to_room)
+		set_angle($olda, 180)
 	elif ESC_LAST_SCENE == "corner_shop":
 		teleport($olda, $exit_to_corner_shop)
+		set_angle($olda, 180)
 	elif ESC_LAST_SCENE == "tram":
 		teleport($olda, $tram_stop)
+		set_angle($olda, 270)
 	else:
 		teleport($olda, $player_start)
 		

@@ -1,10 +1,13 @@
 :setup
 	if ESC_LAST_SCENE == "tram":
 		teleport($olda, $tram_stop)
+		set_angle($olda, 90)
 	elif ESC_LAST_SCENE == "fit_inside" or ESC_LAST_SCENE == "concert":
 		teleport($olda, $exit_to_fit_inside)
+		set_angle($olda, 180)
 	elif ESC_LAST_SCENE == "stromovka_crossroads":
 		teleport($olda, $exit_to_stromovka)
+		set_angle($olda, 270)
 	else:
 		teleport($olda, $player_start)
 

@@ -1,4 +1,6 @@
 :exit_scene
+	# U dveří se Olda otočí doleva ke dveřím.
+	set_angle($olda, 270)
 	# V pondělí (tutorial) ven nejde, v sobotu až po zprávách.
 	if game_day == 0:
 		say($aidam, "Je pozdě večer. Venku teď nic nevyřešíš. Nastav budík a jdi spát.", "", "avatar")

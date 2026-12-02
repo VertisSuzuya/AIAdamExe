@@ -104,6 +104,7 @@ metadata/_custom_type_script = "uid://chu4bvqgwxuts"
 [node name="CanvasModulate" type="CanvasModulate" parent="." unique_id=1813585703 node_paths=PackedStringArray("lights")]
 script = ExtResource("9_3myet")
 lights = NodePath("../Node2D")
+lights_off_hour = 32.0
 lights_fade = 10.0
 
 [node name="drunk" parent="." unique_id=294159516 instance=ExtResource("12_wpulp")]

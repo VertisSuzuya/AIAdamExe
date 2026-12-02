@@ -80,6 +80,7 @@ metadata/_custom_type_script = "uid://chu4bvqgwxuts"
 
 [node name="CanvasModulate" type="CanvasModulate" parent="." unique_id=573217032]
 script = ExtResource("9_5bu6t")
+lights_off_hour = 32.0
 lights_fade = 10.0
 
 [node name="Aidam" parent="." unique_id=1389523226 instance=ExtResource("10_fils5")]

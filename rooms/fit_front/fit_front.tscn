@@ -78,6 +78,7 @@ metadata/_custom_type_script = "uid://chu4bvqgwxuts"
 [node name="CanvasModulate" type="CanvasModulate" parent="." unique_id=1813585703 node_paths=PackedStringArray("lights")]
 script = ExtResource("7_csjcf")
 lights = NodePath("../Node2D")
+lights_off_hour = 32.0
 lights_fade = 10.0
 
 [node name="exit_to_stromovka" type="Area2D" parent="." unique_id=1166144501]

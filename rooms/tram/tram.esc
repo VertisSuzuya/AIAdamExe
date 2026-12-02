@@ -28,6 +28,9 @@
 	# Vystoupit tam, kde nastoupil, než se tramvaj rozjede, je zadarmo.
 	if not (tram_target == tram_from and not tram_moving):
 		set_global("day_minute", day_minute + 30)
+		# Jízda unavuje stejně jako běžný čas (8 za hodinu).
+		if fatigue_on:
+			set_global("fatigue", fatigue + 4)
 	if tram_target == "home_street":
 		change_scene("res://rooms/home_street/home_street.tscn")
 	elif tram_target == "fit_front":

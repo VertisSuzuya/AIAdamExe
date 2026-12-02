@@ -39,3 +39,4 @@
 		set_active("alarm", true)
 
 		say($aidam, "Super, máš nastavený budík, tak můžeš klidně jít spát, klikni s ozubeným kolem na postel.", "", "avatar")
+		say($aidam, "A nezapomeň, do 1 musíš být doma v posteli, jinak omdlíš a vrátím tě na začátek dne, přeci jenom jsi čerstvě po operaci...", "", "avatar")

@@ -18,7 +18,6 @@
 [ext_resource type="Texture2D" uid="uid://bletg7y43dk32" path="res://rooms/oldas_room/oldas_room_lightning3.png" id="16_1oyo6"]
 [ext_resource type="Texture2D" uid="uid://cah80dxenec18" path="res://rooms/oldas_room/footprints_friday.png" id="17_5wg5v"]
 [ext_resource type="Texture2D" uid="uid://dclvjshn86nn4" path="res://rooms/oldas_room/footprints_saturday.png" id="18_87atj"]
-[ext_resource type="PackedScene" uid="uid://dpb3b3afj2hbl" path="res://items/inventory/knife.tscn" id="19_xwqog"]
 
 [sub_resource type="Gradient" id="Gradient_2800j"]
 
@@ -102,7 +101,6 @@ metadata/_custom_type_script = "uid://chu4bvqgwxuts"
 
 [node name="Alarm" parent="." unique_id=764769222 instance=ExtResource("9_1jew0")]
 position = Vector2(1600, 737)
-tooltip_name = "budík"
 
 [node name="ESCInteractionLocation" type="Marker2D" parent="Alarm" unique_id=831776487]
 position = Vector2(-75, 248)
@@ -158,6 +156,7 @@ polygon = PackedVector2Array(-89, -111, 314, 129, 756, -70, 752, -209, 326, -285
 [node name="lightning" type="CanvasModulate" parent="." unique_id=1769523431 node_paths=PackedStringArray("lights")]
 script = ExtResource("13_u3ias")
 lights = NodePath("../night_light")
+lights_off_hour = 32.0
 lights_fade = 10.0
 
 [node name="ESCExit" type="Area2D" parent="." unique_id=1090258592]
@@ -232,9 +231,6 @@ polygon = PackedVector2Array(-722.96814, 512.58386, -388.34534, 606.1659, 2.9154
 position = Vector2(618.0565, 258.85547)
 script = ExtResource("9_ultcx")
 metadata/_custom_type_script = "uid://chu4bvqgwxuts"
-
-[node name="knife" parent="." unique_id=560477882 instance=ExtResource("19_xwqog")]
-position = Vector2(2002, 847)
 
 [node name="tv" type="Area2D" parent="." unique_id=332128744]
 process_mode = 1

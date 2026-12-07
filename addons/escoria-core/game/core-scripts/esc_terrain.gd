@@ -59,7 +59,7 @@ const EscLogger = preload("res://addons/escoria-core/tools/logging/esc_logger.gd
 
 ## Multiplier that determines how much faster the player will walk when fast
 ## mode is on (double clicked)
-@export var player_doubleclick_speed_multiplier: float = 1.5
+@export var player_doubleclick_speed_multiplier: float = 2.5
 
 @export_group("","")
 @export_group("Debug display")

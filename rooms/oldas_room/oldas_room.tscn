@@ -138,7 +138,7 @@ metadata/_custom_type_script = "uid://chu4bvqgwxuts"
 
 [node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="nightstand" unique_id=1930852281]
 position = Vector2(-42, 125)
-polygon = PackedVector2Array(-98, -114, -76, -69, 157, -6, 237, -35, 238, -187, 182, -216, 80, -234, 51, -239, -56, -246, -84, -245)
+polygon = PackedVector2Array(-98, -114, -76, -69, 157, -6, 237, -35, 238, -187, 176, -216, 177, -185, 80, -186, 80, -234, 51, -239, -56, -246, -84, -245)
 
 [node name="bed" type="Area2D" parent="." unique_id=1723255190]
 process_mode = 1

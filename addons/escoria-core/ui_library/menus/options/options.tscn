@@ -33,9 +33,11 @@ theme_override_constants/margin_right = 20
 theme_override_constants/margin_bottom = 20
 
 [node name="options" type="GridContainer" parent="VBoxContainer/MarginContainer"]
+custom_minimum_size = Vector2(1000, 0)
 layout_mode = 2
 size_flags_vertical = 6
 theme_override_constants/h_separation = 40
+theme_override_constants/v_separation = 24
 columns = 2
 
 [node name="label" type="Label" parent="VBoxContainer/MarginContainer/options"]

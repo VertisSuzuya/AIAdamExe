@@ -1,6 +1,57 @@
-[gd_resource type="Theme" load_steps=2 format=3 uid="uid://b081yyinnj03t"]
+[gd_resource type="Theme" format=3 uid="uid://b081yyinnj03t"]
 
-[ext_resource type="FontFile" path="res://addons/escoria-core/ui_library/fonts/caslonantique.tres" id="1"]
+[sub_resource type="Gradient" id="Gradient_grabber"]
+offsets = PackedFloat32Array(0.75, 0.82)
+colors = PackedColorArray(1, 1, 1, 1, 1, 1, 1, 0)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_grabber"]
+gradient = SubResource("Gradient_grabber")
+width = 36
+height = 36
+fill = 1
+fill_from = Vector2(0.5, 0.5)
+fill_to = Vector2(0.5, 0)
+
+[sub_resource type="Gradient" id="Gradient_grabber_hover"]
+offsets = PackedFloat32Array(0.75, 0.82)
+colors = PackedColorArray(0.698039, 1, 0.898039, 1, 0.698039, 1, 0.898039, 0)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_grabber_hover"]
+gradient = SubResource("Gradient_grabber_hover")
+width = 36
+height = 36
+fill = 1
+fill_from = Vector2(0.5, 0.5)
+fill_to = Vector2(0.5, 0)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_slider_fill"]
+content_margin_top = 8.0
+content_margin_bottom = 8.0
+bg_color = Color(0, 0.792157, 0.803922, 1)
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_slider_track"]
+content_margin_top = 8.0
+content_margin_bottom = 8.0
+bg_color = Color(0, 0.215686, 0.219608, 0.9)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0, 0.792157, 0.803922, 1)
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
 
 [resource]
-default_font = ExtResource("1")
+default_font_size = 32
+HSlider/icons/grabber = SubResource("GradientTexture2D_grabber")
+HSlider/icons/grabber_disabled = SubResource("GradientTexture2D_grabber")
+HSlider/icons/grabber_highlight = SubResource("GradientTexture2D_grabber_hover")
+HSlider/styles/grabber_area = SubResource("StyleBoxFlat_slider_fill")
+HSlider/styles/grabber_area_highlight = SubResource("StyleBoxFlat_slider_fill")
+HSlider/styles/slider = SubResource("StyleBoxFlat_slider_track")

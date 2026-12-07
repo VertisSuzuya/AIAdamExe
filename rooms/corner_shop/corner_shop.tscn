@@ -49,6 +49,7 @@ script = ExtResource("5_a85or")
 scales = SubResource("GradientTexture2D_y1023")
 scale_min = 4.0
 scale_max = 7.0
+player_doubleclick_speed_multiplier = 1.5
 metadata/_custom_type_script = "uid://5pbcieq7gpdo"
 
 [node name="NavigationRegion2D" type="NavigationRegion2D" parent="ESCTerrain" unique_id=400683327]

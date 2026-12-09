@@ -40,3 +40,4 @@
 
 		say($aidam, "Super, máš nastavený budík, tak můžeš klidně jít spát, klikni s ozubeným kolem na postel.", "", "avatar")
 		say($aidam, "A nezapomeň, do 1 musíš být doma v posteli, jinak omdlíš a vrátím tě na začátek dne, přeci jenom jsi čerstvě po operaci...", "", "avatar")
+		say($aidam, "Pokud by jsi na cokoliv zapomněl jak se ovládá, klikni na levo v horní části na AIdam a ja ti pomůžu. :)", "", "avatar")

@@ -255,9 +255,14 @@ func element_focused(element_id: String) -> void:
 			and target_obj is ESCItem:
 
 			if target_obj.is_exit:
-				if element_id.contains("_l_"):
+				# Směr šipky z pole Exit Direction u ESCExit ("left"/"right"),
+				# záloha: _l_ / _r_ v Global ID (původní chování pluginu).
+				var direction: String = ""
+				if target_obj is ESCExit:
+					direction = str(target_obj.exit_direction)
+				if direction == "left" or element_id.contains("_l_"):
 					$mouse_layer/verbs_menu.set_by_name("exit_left", "walk")
-				elif element_id.contains("_r_"):
+				elif direction == "right" or element_id.contains("_r_"):
 					$mouse_layer/verbs_menu.set_by_name("exit_right", "walk")
 				else:
 					$mouse_layer/verbs_menu.set_by_name("walk")

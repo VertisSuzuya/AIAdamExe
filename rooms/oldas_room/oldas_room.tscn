@@ -164,6 +164,7 @@ position = Vector2(200, 634)
 script = ExtResource("14_go63i")
 target_scene = "uid://djysrcw13uoa8"
 global_id = "exit_to_street"
+exit_direction = "left"
 esc_script = "res://rooms/oldas_room/exit_to_street.esc"
 tooltip_name = "Jít ven"
 default_action = "use"

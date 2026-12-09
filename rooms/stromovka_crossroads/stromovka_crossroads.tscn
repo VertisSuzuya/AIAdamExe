@@ -127,6 +127,7 @@ script = ExtResource("11_6x1vv")
 target_scene = "uid://ctx1svesdmltj"
 switch_sound = ExtResource("12_ptrtu")
 global_id = "exit_to_long"
+exit_direction = "left"
 tooltip_name = "Cesta na Stromovku"
 default_action = "use"
 metadata/_custom_type_script = "uid://btt4cprco53ec"
@@ -151,6 +152,7 @@ metadata/_custom_type_script = "uid://chu4bvqgwxuts"
 script = ExtResource("11_6x1vv")
 target_scene = "uid://boiv4y0sf8v7e"
 global_id = "exit_to_fit_front"
+exit_direction = "right"
 tooltip_name = "Cesta zpět ke škole"
 metadata/_custom_type_script = "uid://btt4cprco53ec"
 

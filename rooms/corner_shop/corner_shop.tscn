@@ -61,6 +61,7 @@ script = ExtResource("6_4m7rp")
 target_scene = "uid://djysrcw13uoa8"
 switch_sound = ExtResource("7_skdrw")
 global_id = "exit_to_home_street"
+exit_direction = "left"
 tooltip_name = "Jít ven na ulici"
 default_action = "use"
 metadata/_custom_type_script = "uid://btt4cprco53ec"

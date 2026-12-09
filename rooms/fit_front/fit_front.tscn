@@ -86,6 +86,7 @@ position = Vector2(1772, 773)
 script = ExtResource("8_odan4")
 target_scene = "uid://tx4ttaq0i75b"
 global_id = "exit_to_stromovka"
+exit_direction = "right"
 esc_script = "res://rooms/fit_front/exit_to_stromovka.esc"
 tooltip_name = "Jít na Stromovku"
 metadata/_custom_type_script = "uid://btt4cprco53ec"

@@ -59,7 +59,7 @@ script = ExtResource("6_n5c1c")
 target_scene = "uid://tx4ttaq0i75b"
 switch_sound = ExtResource("7_3yyy0")
 global_id = "exit_to_crossroads"
-tooltip_name = "Cesta na krizovatku"
+tooltip_name = "Cesta ke kavárně"
 default_action = "use"
 metadata/_custom_type_script = "uid://btt4cprco53ec"
 

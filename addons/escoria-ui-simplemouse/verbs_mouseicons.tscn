@@ -6,9 +6,9 @@
 [ext_resource type="Texture2D" uid="uid://bfmkf5kcpjc3s" path="res://grafika/grabcursor.png" id="4_vonhm"]
 [ext_resource type="Texture2D" uid="uid://7ndjlql3fm3m" path="res://grafika/usecursor.png" id="5_y6lk4"]
 [ext_resource type="Texture2D" uid="uid://8y8fyk2vimig" path="res://grafika/speakcursor.png" id="6_u5yai"]
-[ext_resource type="Texture2D" uid="uid://1q6sk1txgtoa" path="res://addons/escoria-ui-simplemouse/cursors/new/arrow_w.png" id="7_p2p4e"]
-[ext_resource type="Texture2D" uid="uid://cm0couhp7i7sh" path="res://addons/escoria-ui-simplemouse/cursors/new/arrow_e.png" id="8_5phyn"]
-[ext_resource type="Texture2D" uid="uid://cla4xjds857g1" path="res://addons/escoria-ui-simplemouse/cursors/new/wait_b.png" id="9_y6lk4"]
+[ext_resource type="Texture2D" uid="uid://dubjdp7vy087w" path="res://grafika/leftarrow.png" id="7_y6lk4"]
+[ext_resource type="Texture2D" uid="uid://u74n5do765xp" path="res://grafika/rightarrow.png" id="8_vonhm"]
+[ext_resource type="Texture2D" uid="uid://dsnf7ky8oqbcs" path="res://grafika/hourglass.png" id="9_u5yai"]
 
 [node name="verbs_menu" type="Control" unique_id=464373944]
 layout_mode = 3
@@ -68,19 +68,19 @@ texture = ExtResource("6_u5yai")
 layout_mode = 2
 size_flags_horizontal = 6
 size_flags_vertical = 6
-texture = ExtResource("7_p2p4e")
+texture = ExtResource("7_y6lk4")
 
 [node name="exit_right" type="TextureRect" parent="actions" unique_id=415377045]
 layout_mode = 2
 size_flags_horizontal = 6
 size_flags_vertical = 6
-texture = ExtResource("8_5phyn")
+texture = ExtResource("8_vonhm")
 
 [node name="wait" type="TextureRect" parent="actions" unique_id=1831818285]
 layout_mode = 2
 size_flags_horizontal = 6
 size_flags_vertical = 4
-texture = ExtResource("9_y6lk4")
+texture = ExtResource("9_u5yai")
 
 [node name="mouse_position" type="Control" parent="." unique_id=1277781179]
 anchors_preset = 0

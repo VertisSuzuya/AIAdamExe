@@ -63,6 +63,8 @@ var _applied_room: Node = null
 # čísla nebere), přičtou se, až dají celý bod.
 var _fatigue_fraction: float = 0.0
 
+# Po načtení checkpointu znovu přehrát úvod dne (:morning v místnosti).
+var _replay_intro: bool = false
 
 func _process(delta: float) -> void:
 	_connect_signals()
@@ -86,8 +88,17 @@ func _process(delta: float) -> void:
 	# Místnost bez :setup nebo po načtení hry: :apply_time ještě neproběhla.
 	if room != _applied_room:
 		_applied_room = room
+		var steps: Array = []
 		if _room_has_apply_time(room):
-			_run_steps([[room.compiled_script, EVENT_APPLY_TIME]])
+			steps.append([room.compiled_script, EVENT_APPLY_TIME])
+		# Po načtení checkpointu: Escoria nespouští :setup ani :ready,
+		# úvod dne (:morning) se proto přehraje znovu.
+		if _replay_intro:
+			_replay_intro = false
+			steps.append(func(): escoria.globals_manager.set_global("day_replay", true))
+			steps.append([room.compiled_script, "morning"])
+		if not steps.is_empty():
+			_run_steps(steps)
 			return
 
 	# Začátek dne: uložit checkpoint, až žádná událost neběží ani nečeká.
@@ -250,6 +261,7 @@ func _save_checkpoint() -> void:
 
 
 func _load_checkpoint() -> void:
+	_replay_intro = true
 	var slot_path: String = _slot_path()
 	DirAccess.copy_absolute(CHECKPOINT_PATH, slot_path)
 	# load_game soubor přečte hned na začátku (před prvním await),

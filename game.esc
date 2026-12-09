@@ -2,7 +2,8 @@
 	show_menu("main")
 :newgame
 	#####################################MONDAY#####################################
-
+	set_global("day_replay", false)
+	
 	set_global("brick_taken", false)
 	set_global("lab_flashbacks_done", false)
 	set_global("lab_intro_done", false)

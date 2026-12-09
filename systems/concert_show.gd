@@ -392,10 +392,10 @@ func _draw_field() -> void:
 	if _combo >= 5:
 		_field.draw_string(_font, Vector2(660, 560), str(_combo),
 				HORIZONTAL_ALIGNMENT_CENTER, 600, 36, Color(1, 1, 1, 0.8))
-	_field.draw_string(_font, Vector2(40, 70), "Combo %d" % _combo,
-			HORIZONTAL_ALIGNMENT_LEFT, -1, 40, Color.WHITE)
-	_field.draw_string(_font, Vector2(40, 112), "%d %%" % _accuracy(),
-			HORIZONTAL_ALIGNMENT_LEFT, -1, 30, Color(0.8, 0.9, 1.0))
+	_field.draw_string(_font, Vector2(660, 70), "Combo %d" % _combo,
+			HORIZONTAL_ALIGNMENT_CENTER, 600, 40, Color.WHITE)
+	_field.draw_string(_font, Vector2(660, 112), "%d %%" % _accuracy(),
+			HORIZONTAL_ALIGNMENT_CENTER, 600, 30, Color(0.8, 0.9, 1.0))
 
 	for p in _popups:
 		var f: float = p[3] / p[4]

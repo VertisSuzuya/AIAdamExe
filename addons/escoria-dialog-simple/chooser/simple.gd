@@ -6,6 +6,8 @@ extends ESCDialogOptionsChooser
 @export var color_normal = Color(1.0,1.0,1.0,1.0) # (Color, RGB)
 @export var color_hover = Color(0.0, 0.792157, 0.803922, 1.0) # (Color, RGB)
 @export var font_size: int = 32
+## Odrážka před každou volbou, aby šla odlišit od běžných replik.
+@export var option_prefix: String = "- "
 
 
 var _no_more_options: bool = false
@@ -36,7 +38,7 @@ func show_chooser():
 	for option in self.dialog.options:
 		if option.is_valid():
 			var option_node = Button.new()
-			option_node.text = (option as ESCDialogOption).option
+			option_node.text = option_prefix + (option as ESCDialogOption).option
 			option_node.flat = true
 			option_node.alignment = HORIZONTAL_ALIGNMENT_LEFT
 			option_node.add_theme_font_size_override("font_size", font_size)

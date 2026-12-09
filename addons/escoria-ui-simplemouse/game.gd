@@ -105,13 +105,32 @@ func _exit_tree():
 	if _is_gamepad_connected:
 		_on_gamepad_disconnected()
 
-
+##upraveno pro funkcionalitu vcetne klaves
 func _input(event: InputEvent) -> void:
 	super._input(event)
+	# Klávesy 1–5 mimo is_ready_for_inputs(): _on_room_ready níže nevolá super,
+	# takže room_ready_for_inputs zůstává false.
+	if event is InputEventKey and event.pressed and not event.echo \
+			and not event.ctrl_pressed and not event.alt_pressed \
+			and escoria.inputs_manager.input_mode == ESCInputsManager.INPUT_ALL:
+		var index := _cursor_key_index(event)
+		if index >= 0:
+			$mouse_layer/verbs_menu.select_actions_cursor(index)
+			get_viewport().set_input_as_handled()
+		return
 	if escoria.get_escoria().is_ready_for_inputs():
 		if event is InputEventMouseMotion:
 			_current_mouse_pos = get_global_mouse_position()
 			update_tooltip_following_mouse_position()
+
+
+## Klávesy 1–5 (horní řada i numerická klávesnice) → pořadí kurzoru, jinak -1.
+func _cursor_key_index(event: InputEventKey) -> int:
+	if event.physical_keycode >= KEY_1 and event.physical_keycode <= KEY_5:
+		return event.physical_keycode - KEY_1
+	if event.keycode >= KEY_KP_1 and event.keycode <= KEY_KP_5:
+		return event.keycode - KEY_KP_1
+	return -1
 
 
 # https://github.com/godotengine/godot-demo-projects/blob/3.4-585455e/misc/joypads/joypads.gd

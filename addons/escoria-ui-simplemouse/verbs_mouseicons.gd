@@ -28,6 +28,14 @@ func iterate_actions_cursor(direction: int):
 		clear_tool_texture()
 	action_manually_changed = true
 
+## Vybere kurzor podle pořadí (0 walk, 1 look, 2 pickup, 3 use, 4 talk), klávesy 1–5.
+func select_actions_cursor(index: int) -> void:
+	if index < 0 or index > 4:
+		return
+	set_by_name(cursors[index].name)
+	if $mouse_position/tool.texture != null:
+		clear_tool_texture()
+	action_manually_changed = true
 
 func set_by_name(name: String, force_verb: String = "") -> void:
 	for i in cursors.size():

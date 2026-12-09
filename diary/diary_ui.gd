@@ -10,6 +10,33 @@ extends Control
 const DAY_NAMES = ["Pondělí", "Úterý", "Středa", "Čtvrtek", "Pátek", "Sobota", "Neděle"]
 const DAY_SHORT = ["Po", "Út", "St", "Čt", "Pá", "So", "Ne"]
 
+const INFO_TAB = 7
+const INFO_TEXT = """[b]Kurzory[/b]
+• Kolečko myši nebo klávesy 1–5 přepínají kurzor:
+  1 chůze, 2 podívat se, 3 sebrat-prohrabat, 4 použít+věci z inventáře, 5 mluvit.
+• Pravé tlačítko je rovnou využití podívání se na něco.
+• Najetím na věc se kurzor sám přepne na nejvhodnější akci(stále někde může chybět).
+
+[b]Pohyb[/b]
+• Klikni, kam má Olda jít. Dvojklikem běží.
+• Šipka u kurzoru znamená východ do jiného místa.
+
+[b]Předměty[/b]
+• Inventář otevřeš a zavřeš kliknutím na záložku INVENTÁŘ dole.
+• Použití: zvol kurzor „použít“ (4), klikni na předmět v inventáři
+  a pak na věc nebo osobu, na kterou ho chceš použít.
+
+[b]Čas[/b]
+• Čas běží jen mimo rozhovory. Každý den musíš splnit úkol a jít spát.
+• Když nestihneš do 1:00, den začne znovu od rána.
+• Den můžeš začít znovu i sám, tlačítkem v deníku.
+
+[b]Ostatní[/b]
+• Doporučuju si hru ukládat a pojmenovávat pro lehčí průchod hrou.
+• Klik mimo diologové okno instantně dopíše momentální dialog.
+• Esc otevře menu (uložení, načtení, nastavení)."""
+
+
 @export var peek_width: float = 48.0      # kolik panelu zůstane vidět, když je zavřený
 @export var slide_time: float = 0.35
 ## Záložka „AIdam“ v souřadnicích panelu, klik na ni deník otevře a zavře.
@@ -128,7 +155,16 @@ func _build_controls() -> void:
 		button.pressed.connect(_select_day.bind(i))
 		tabs.add_child(button)
 		_tab_buttons.append(button)
-
+		
+	var info_button := Button.new()
+	info_button.text = "?"
+	info_button.toggle_mode = true
+	info_button.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+	info_button.add_theme_font_size_override("font_size", button_font_size)
+	info_button.pressed.connect(_select_day.bind(INFO_TAB))
+	tabs.add_child(info_button)
+	_tab_buttons.append(info_button)
+	
 	_restart_button = Button.new()
 	_restart_button.name = "restart_day"
 	_restart_button.position = restart_rect.position
@@ -164,18 +200,25 @@ func _current_day() -> int:
 
 
 func _select_day(day: int) -> void:
-	_selected_day = clampi(day, 0, _current_day())
+	_selected_day = INFO_TAB if day == INFO_TAB else clampi(day, 0, _current_day())
 	_cancel_confirm()
 	_refresh()
 
 
 func _refresh() -> void:
 	var today: int = _current_day()
+	for i in _tab_buttons.size():
+		_tab_buttons[i].disabled = i > today and i != INFO_TAB
+		_tab_buttons[i].set_pressed_no_signal(i == _selected_day)
+
+	if _selected_day == INFO_TAB:
+		day_label.text = "Nápověda"
+		entries_label.text = INFO_TEXT
+		_restart_button.visible = false
+		return
+
 	_selected_day = mini(_selected_day, today)
 	day_label.text = DAY_NAMES[_selected_day]
-	for i in _tab_buttons.size():
-		_tab_buttons[i].disabled = i > today
-		_tab_buttons[i].set_pressed_no_signal(i == _selected_day)
 
 	var entries: Array = diary.entries_for_day(_selected_day)
 	if entries.is_empty():

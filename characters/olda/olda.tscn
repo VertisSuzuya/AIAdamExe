@@ -7,7 +7,9 @@
 [ext_resource type="Texture2D" uid="uid://bw3f5lmte4lmg" path="res://characters/olda/Olda_clean_left.png" id="5_cleft"]
 [ext_resource type="Texture2D" uid="uid://bf3jjpuv4fe6s" path="res://characters/olda/Olda_clean_right.png" id="6_cright"]
 [ext_resource type="Texture2D" uid="uid://d2vf1wqppo32f" path="res://characters/olda/Olda_dirty_front.png" id="7_dfront"]
+[ext_resource type="Texture2D" uid="uid://ds74vyu0vsw36" path="res://characters/olda/Olda_dirty_back.png" id="7_ww2tq"]
 [ext_resource type="Script" uid="uid://85bledusisk1" path="res://addons/escoria-core/game/core-scripts/esc_dialog_location.gd" id="8_dialog"]
+[ext_resource type="Texture2D" uid="uid://bbq3xm1o5kgaf" path="res://characters/olda/Olda_dirty_right.png" id="9_4l43j"]
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_vqt0v"]
 animations = [{
@@ -69,7 +71,15 @@ animations = [{
 }, {
 "frames": [{
 "duration": 1.0,
-"texture": ExtResource("3_cback")
+"texture": ExtResource("6_cright")
+}],
+"loop": 1,
+"name": &"clean_walk_right",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("7_ww2tq")
 }],
 "loop": 1,
 "name": &"idle_back",
@@ -85,7 +95,7 @@ animations = [{
 }, {
 "frames": [{
 "duration": 1.0,
-"texture": ExtResource("5_cleft")
+"texture": ExtResource("9_4l43j")
 }],
 "loop": 1,
 "name": &"idle_left",
@@ -93,7 +103,7 @@ animations = [{
 }, {
 "frames": [{
 "duration": 1.0,
-"texture": ExtResource("6_cright")
+"texture": ExtResource("9_4l43j")
 }],
 "loop": 1,
 "name": &"idle_right",
@@ -101,7 +111,7 @@ animations = [{
 }, {
 "frames": [{
 "duration": 1.0,
-"texture": ExtResource("3_cback")
+"texture": ExtResource("7_ww2tq")
 }],
 "loop": 1,
 "name": &"walk_back",
@@ -117,14 +127,23 @@ animations = [{
 }, {
 "frames": [{
 "duration": 1.0,
-"texture": ExtResource("5_cleft")
+"texture": ExtResource("9_4l43j")
 }],
 "loop": 1,
 "name": &"walk_left",
 "speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("9_4l43j")
+}],
+"loop": 1,
+"name": &"walk_right",
+"speed": 5.0
 }]
 
 [sub_resource type="CapsuleShape2D" id="CapsuleShape2D_vqt0v"]
+radius = 16.0
 height = 74.0
 
 [node name="Olda" type="Area2D" unique_id=756662814]
@@ -145,7 +164,7 @@ metadata/_custom_type_script = "uid://btrr8e33hu0i4"
 position = Vector2(-0.9999999, -35)
 scale = Vector2(0.13385415, 0.13671874)
 sprite_frames = SubResource("SpriteFrames_vqt0v")
-animation = &"idle_front"
+animation = &"walk_front"
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=2115226570]
 position = Vector2(0, -32)

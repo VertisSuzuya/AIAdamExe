@@ -30,8 +30,7 @@ animation = "walk_back"
 
 [sub_resource type="Resource" id="Name_w1"]
 script = ExtResource("2_name")
-animation = "walk_left"
-mirrored = true
+animation = "walk_right"
 
 [sub_resource type="Resource" id="Name_w2"]
 script = ExtResource("2_name")
@@ -39,7 +38,8 @@ animation = "walk_front"
 
 [sub_resource type="Resource" id="Name_w3"]
 script = ExtResource("2_name")
-animation = "walk_left"
+animation = "idle_right"
+mirrored = true
 
 [sub_resource type="Resource" id="Name_i0"]
 script = ExtResource("2_name")
@@ -55,7 +55,8 @@ animation = "idle_front"
 
 [sub_resource type="Resource" id="Name_i3"]
 script = ExtResource("2_name")
-animation = "idle_left"
+animation = "idle_right"
+mirrored = true
 
 [sub_resource type="Resource" id="Name_s0"]
 script = ExtResource("2_name")

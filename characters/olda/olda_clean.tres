@@ -4,78 +4,83 @@
 [ext_resource type="Script" uid="uid://clixil1u5exq7" path="res://addons/escoria-core/game/core-scripts/resources/esc_animationname.gd" id="2_name"]
 [ext_resource type="Script" uid="uid://sksvt0n8gle2" path="res://addons/escoria-core/game/core-scripts/resources/esc_animationresource.gd" id="3_res"]
 
-[sub_resource type="Resource" id="Angle_a0"]
+[sub_resource type="Resource" id="Angle_0"]
 script = ExtResource("1_angle")
-angle_start = 315
-angle_size = 90
+angle_start = 338
+angle_size = 45
 
-[sub_resource type="Resource" id="Angle_a1"]
+[sub_resource type="Resource" id="Angle_1"]
 script = ExtResource("1_angle")
-angle_start = 45
-angle_size = 90
+angle_start = 23
+angle_size = 45
 
-[sub_resource type="Resource" id="Angle_a2"]
+[sub_resource type="Resource" id="Angle_2"]
 script = ExtResource("1_angle")
-angle_start = 135
-angle_size = 90
+angle_start = 68
+angle_size = 45
 
-[sub_resource type="Resource" id="Angle_a3"]
+[sub_resource type="Resource" id="Angle_3"]
 script = ExtResource("1_angle")
-angle_start = 225
-angle_size = 90
+angle_start = 113
+angle_size = 45
 
-[sub_resource type="Resource" id="Name_w0"]
+[sub_resource type="Resource" id="Angle_4"]
+script = ExtResource("1_angle")
+angle_start = 158
+angle_size = 45
+
+[sub_resource type="Resource" id="Angle_5"]
+script = ExtResource("1_angle")
+angle_start = 203
+angle_size = 45
+
+[sub_resource type="Resource" id="Angle_6"]
+script = ExtResource("1_angle")
+angle_start = 248
+angle_size = 45
+
+[sub_resource type="Resource" id="Angle_7"]
+script = ExtResource("1_angle")
+angle_start = 293
+angle_size = 45
+
+[sub_resource type="Resource" id="Name_back"]
 script = ExtResource("2_name")
-animation = "clean_walk_back"
+animation = "clean_idle_back"
 
-[sub_resource type="Resource" id="Name_w1"]
+[sub_resource type="Resource" id="Name_back_right"]
 script = ExtResource("2_name")
-animation = "clean_walk_left"
+animation = "clean_idle_back_right"
+
+[sub_resource type="Resource" id="Name_right"]
+script = ExtResource("2_name")
+animation = "clean_idle_right"
+
+[sub_resource type="Resource" id="Name_front_right"]
+script = ExtResource("2_name")
+animation = "clean_idle_front_right"
+
+[sub_resource type="Resource" id="Name_front"]
+script = ExtResource("2_name")
+animation = "clean_idle_front"
+
+[sub_resource type="Resource" id="Name_front_left"]
+script = ExtResource("2_name")
+animation = "clean_idle_front_right"
 mirrored = true
 
-[sub_resource type="Resource" id="Name_w2"]
-script = ExtResource("2_name")
-animation = "clean_walk_front"
-
-[sub_resource type="Resource" id="Name_w3"]
-script = ExtResource("2_name")
-animation = "clean_walk_left"
-
-[sub_resource type="Resource" id="Name_i0"]
-script = ExtResource("2_name")
-animation = "clean_idle_back"
-
-[sub_resource type="Resource" id="Name_i1"]
-script = ExtResource("2_name")
-animation = "clean_idle_right"
-
-[sub_resource type="Resource" id="Name_i2"]
-script = ExtResource("2_name")
-animation = "clean_idle_front"
-
-[sub_resource type="Resource" id="Name_i3"]
+[sub_resource type="Resource" id="Name_left"]
 script = ExtResource("2_name")
 animation = "clean_idle_left"
 
-[sub_resource type="Resource" id="Name_s0"]
+[sub_resource type="Resource" id="Name_back_left"]
 script = ExtResource("2_name")
-animation = "clean_idle_back"
-
-[sub_resource type="Resource" id="Name_s1"]
-script = ExtResource("2_name")
-animation = "clean_idle_right"
-
-[sub_resource type="Resource" id="Name_s2"]
-script = ExtResource("2_name")
-animation = "clean_idle_front"
-
-[sub_resource type="Resource" id="Name_s3"]
-script = ExtResource("2_name")
-animation = "clean_idle_left"
+animation = "clean_idle_back_right"
+mirrored = true
 
 [resource]
 script = ExtResource("3_res")
-dir_angles = Array[ExtResource("1_angle")]([SubResource("Angle_a0"), SubResource("Angle_a1"), SubResource("Angle_a2"), SubResource("Angle_a3")])
-directions = Array[ExtResource("2_name")]([SubResource("Name_w0"), SubResource("Name_w1"), SubResource("Name_w2"), SubResource("Name_w3")])
-idles = Array[ExtResource("2_name")]([SubResource("Name_i0"), SubResource("Name_i1"), SubResource("Name_i2"), SubResource("Name_i3")])
-speaks = Array[ExtResource("2_name")]([SubResource("Name_s0"), SubResource("Name_s1"), SubResource("Name_s2"), SubResource("Name_s3")])
+dir_angles = Array[ExtResource("1_angle")]([SubResource("Angle_0"), SubResource("Angle_1"), SubResource("Angle_2"), SubResource("Angle_3"), SubResource("Angle_4"), SubResource("Angle_5"), SubResource("Angle_6"), SubResource("Angle_7")])
+directions = Array[ExtResource("2_name")]([SubResource("Name_back"), SubResource("Name_back_right"), SubResource("Name_right"), SubResource("Name_front_right"), SubResource("Name_front"), SubResource("Name_front_left"), SubResource("Name_left"), SubResource("Name_back_left")])
+idles = Array[ExtResource("2_name")]([SubResource("Name_back"), SubResource("Name_back_right"), SubResource("Name_right"), SubResource("Name_front_right"), SubResource("Name_front"), SubResource("Name_front_left"), SubResource("Name_left"), SubResource("Name_back_left")])
+speaks = Array[ExtResource("2_name")]([SubResource("Name_back"), SubResource("Name_back_right"), SubResource("Name_right"), SubResource("Name_front_right"), SubResource("Name_front"), SubResource("Name_front_left"), SubResource("Name_left"), SubResource("Name_back_left")])

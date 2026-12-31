@@ -9,7 +9,9 @@
 [ext_resource type="Texture2D" uid="uid://d2vf1wqppo32f" path="res://characters/olda/Olda_dirty_front.png" id="7_dfront"]
 [ext_resource type="Texture2D" uid="uid://ds74vyu0vsw36" path="res://characters/olda/Olda_dirty_back.png" id="7_ww2tq"]
 [ext_resource type="Script" uid="uid://85bledusisk1" path="res://addons/escoria-core/game/core-scripts/esc_dialog_location.gd" id="8_dialog"]
+[ext_resource type="Texture2D" uid="uid://dpkdy8htnf0kp" path="res://characters/olda/Olda_clean_back_right.png" id="8_dpmr3"]
 [ext_resource type="Texture2D" uid="uid://bbq3xm1o5kgaf" path="res://characters/olda/Olda_dirty_right.png" id="9_4l43j"]
+[ext_resource type="Texture2D" uid="uid://u5fngbo44lbn" path="res://characters/olda/Olda_clean_front_right.png" id="10_yi8pr"]
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_vqt0v"]
 animations = [{
@@ -23,10 +25,26 @@ animations = [{
 }, {
 "frames": [{
 "duration": 1.0,
+"texture": ExtResource("8_dpmr3")
+}],
+"loop": 1,
+"name": &"clean_idle_back_right",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
 "texture": ExtResource("4_cfront")
 }],
 "loop": 1,
 "name": &"clean_idle_front",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("10_yi8pr")
+}],
+"loop": 1,
+"name": &"clean_idle_front_right",
 "speed": 5.0
 }, {
 "frames": [{

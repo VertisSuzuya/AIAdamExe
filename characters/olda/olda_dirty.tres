@@ -24,59 +24,26 @@ script = ExtResource("1_angle")
 angle_start = 225
 angle_size = 90
 
-[sub_resource type="Resource" id="Name_w0"]
-script = ExtResource("2_name")
-animation = "walk_back"
-
-[sub_resource type="Resource" id="Name_w1"]
-script = ExtResource("2_name")
-animation = "walk_right"
-
-[sub_resource type="Resource" id="Name_w2"]
-script = ExtResource("2_name")
-animation = "walk_front"
-
-[sub_resource type="Resource" id="Name_w3"]
-script = ExtResource("2_name")
-animation = "idle_right"
-mirrored = true
-
-[sub_resource type="Resource" id="Name_i0"]
+[sub_resource type="Resource" id="Name_back"]
 script = ExtResource("2_name")
 animation = "idle_back"
 
-[sub_resource type="Resource" id="Name_i1"]
+[sub_resource type="Resource" id="Name_right"]
 script = ExtResource("2_name")
 animation = "idle_right"
 
-[sub_resource type="Resource" id="Name_i2"]
+[sub_resource type="Resource" id="Name_front"]
 script = ExtResource("2_name")
 animation = "idle_front"
 
-[sub_resource type="Resource" id="Name_i3"]
+[sub_resource type="Resource" id="Name_left"]
 script = ExtResource("2_name")
 animation = "idle_right"
 mirrored = true
-
-[sub_resource type="Resource" id="Name_s0"]
-script = ExtResource("2_name")
-animation = "idle_back"
-
-[sub_resource type="Resource" id="Name_s1"]
-script = ExtResource("2_name")
-animation = "idle_right"
-
-[sub_resource type="Resource" id="Name_s2"]
-script = ExtResource("2_name")
-animation = "idle_front"
-
-[sub_resource type="Resource" id="Name_s3"]
-script = ExtResource("2_name")
-animation = "idle_left"
 
 [resource]
 script = ExtResource("3_res")
 dir_angles = Array[ExtResource("1_angle")]([SubResource("Angle_a0"), SubResource("Angle_a1"), SubResource("Angle_a2"), SubResource("Angle_a3")])
-directions = Array[ExtResource("2_name")]([SubResource("Name_w0"), SubResource("Name_w1"), SubResource("Name_w2"), SubResource("Name_w3")])
-idles = Array[ExtResource("2_name")]([SubResource("Name_i0"), SubResource("Name_i1"), SubResource("Name_i2"), SubResource("Name_i3")])
-speaks = Array[ExtResource("2_name")]([SubResource("Name_s0"), SubResource("Name_s1"), SubResource("Name_s2"), SubResource("Name_s3")])
+directions = Array[ExtResource("2_name")]([SubResource("Name_back"), SubResource("Name_right"), SubResource("Name_front"), SubResource("Name_left")])
+idles = Array[ExtResource("2_name")]([SubResource("Name_back"), SubResource("Name_right"), SubResource("Name_front"), SubResource("Name_left")])
+speaks = Array[ExtResource("2_name")]([SubResource("Name_back"), SubResource("Name_right"), SubResource("Name_front"), SubResource("Name_left")])
